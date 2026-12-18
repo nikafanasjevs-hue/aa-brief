@@ -1,31 +1,31 @@
 {
- "generatedAt": "2026-12-18T19:01:16.211Z",
+ "generatedAt": "2026-12-18T20:12:39.227Z",
  "date": "2026-12-18",
  "edition": "2026-12-18-pm",
  "aiSummaries": false,
  "aiProvider": null,
- "ntfyTopic": null,
+ "ntfyTopic": "aa-brief-9402174372fe",
  "market": {
   "eth": {
-   "usd": 1499,
-   "eur": 1403.24,
-   "change24h": 0.9105269013157544,
-   "change7d": 3.444550554691813
+   "usd": 1498.09,
+   "eur": 1401.92,
+   "change24h": 0.5367611641934096,
+   "change7d": 3.381752328537858
   },
   "spx": {
    "name": "S&P 500",
-   "usd": 7300.24,
-   "change24h": 1.4401231267178882
+   "usd": 7300.67,
+   "change24h": 1.4460981704074818
   },
   "ndx": {
    "name": "Nasdaq",
-   "usd": 24805.37,
-   "change24h": 1.5773443006120345
+   "usd": 24818.287,
+   "change24h": 1.6302390792962924
   },
   "nvda": {
    "name": "Nvidia",
-   "usd": 139.26,
-   "change24h": 1.08150953134353
+   "usd": 140.23,
+   "change24h": 1.7855815135739128
   }
  },
  "sections": [
@@ -51,7 +51,7 @@
      "image": null,
      "readable": false,
      "trusted": true,
-     "coverage": 2
+     "coverage": 3
     },
     {
      "rank": 2,
@@ -119,6 +119,38 @@
     },
     {
      "rank": 6,
+     "title": "Daniil Medvedev appeals for change in tennis as he calls current situation ‘not normal’",
+     "fullTitle": "Daniil Medvedev appeals for change in tennis as he calls current situation ‘not normal’",
+     "summary": null,
+     "lang": "en",
+     "points": [],
+     "why": null,
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KQk9lUmI1NnRnNjhja3AxWERQQnUzMnAzWnFnUjA1aWotaVRhM0dzTW1pczlwVWxfN19XMjFkSDhRZlNvSnFrcGZyN1RoSjA3SFQ3cklyb21fRTJWYlYwSnRjMDZkd3owRFZZa1lZSkh4bVI0aWtiMV9PcTVyOWRjM0JqWXlNam1pQjd6dmkyNWNjTV9Kbg?oc=5",
+     "date": "2026-12-18T17:00:00.000Z",
+     "image": null,
+     "readable": false,
+     "trusted": true,
+     "coverage": 1
+    },
+    {
+     "rank": 7,
+     "title": "Mats Wilander on what Jannik Sinner needs to do to beat Carlos Alcaraz",
+     "fullTitle": "Mats Wilander on what Jannik Sinner needs to do to beat Carlos Alcaraz",
+     "summary": null,
+     "lang": "en",
+     "points": [],
+     "why": null,
+     "source": "Tennis World USA",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUGhYQXNTcXA3RXZqcGtUQXQ0WWNSQ2JPSWwwYTJWTnM1ellpdEFUYm1lZmZraFU5ZFFMdmgyRUJtQVlkLUttUGVuR2JTWmxyZk1EZG1FLThUdTZoU0J2VVAwQnRVQmVaVFdrekpnZzNPZl80VVh5SExpRm5CRmQ5eWN0eGNmY3R2M182dlU3TFp3SHRVS2ctdzJqU0hyWEp0Z3dIS01XUWpxQU5MNThwd3dzN3BJOXVCSEozbmx4UmNzWVVObnk3aTJpQmFpVHdVQVE?oc=5",
+     "date": "2026-12-18T19:30:58.000Z",
+     "image": null,
+     "readable": false,
+     "trusted": true,
+     "coverage": 1
+    },
+    {
+     "rank": 8,
      "title": "Alexander Zverev warned why he might struggle to enjoy being world number one, ‘I have serious doubts’",
      "fullTitle": "Alexander Zverev warned why he might struggle to enjoy being world number one, ‘I have serious doubts’",
      "summary": null,
@@ -134,23 +166,7 @@
      "coverage": 1
     },
     {
-     "rank": 7,
-     "title": "The last British man to win the Australian Open singles title after Andy Murray’s five final defeats",
-     "fullTitle": "The last British man to win the Australian Open singles title after Andy Murray’s five final defeats",
-     "summary": null,
-     "lang": "en",
-     "points": [],
-     "why": null,
-     "source": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYmJIVlFxWUJpWlhIMUg1SnViM2pHdzNWU3ZyeWx6MzQ0VHVWZGhtNDBpYzJnTlp5aWxxandpSTJ0eTJmWURPYmNRRy03ZHp5RkdIUjBXVVE4QzJsR2JNeHNhYWtwNW9kbEtxd2FPRWRicDF4V2F6eWV2MVBtRjVnTl82S0FsTlIxZ0dOdXhzUEw?oc=5",
-     "date": "2026-12-18T18:00:00.000Z",
-     "image": null,
-     "readable": false,
-     "trusted": true,
-     "coverage": 1
-    },
-    {
-     "rank": 8,
+     "rank": 9,
      "title": "Rennae Stubbs expresses concern over Sinner's recovery ahead of the 2027 season",
      "fullTitle": "Rennae Stubbs expresses concern over Sinner's recovery ahead of the 2027 season",
      "summary": null,
@@ -160,22 +176,6 @@
      "source": "Tennis World USA",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdFJmanhDNHltbnF2UllRY2RJS2ZqSkVHZm44V0VVcUlFX3VWYmI5Z3JwY0M3RmdRZll3Y0JCZ2V0bXV5WXo3V1hnQUVGX1R1TlFkUVBtNmhfb2lmS3pEckEtRlp4azFWWHYtUkNWZFRHdnljbkdpSnJiSERoSG1rU21qalJzUFRHWlpmMGxGTGFVdjVjNzNYeFpQYjB6dU1HV1p1cG0taURER2tWTUN3bTFxME9mZWZlVVhGZDcyTVM2b2Rva1BWNUc5Z2lDZGEyM1NDd2lNUmIxaTk5MFE?oc=5",
      "date": "2026-12-18T12:00:23.000Z",
-     "image": null,
-     "readable": false,
-     "trusted": true,
-     "coverage": 1
-    },
-    {
-     "rank": 9,
-     "title": "Adriano Panatta explains why Italy is special even without Jannik Sinner",
-     "fullTitle": "Adriano Panatta explains why Italy is special even without Jannik Sinner",
-     "summary": null,
-     "lang": "en",
-     "points": [],
-     "why": null,
-     "source": "Tennis World USA",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzRCdUVZbXVLYVNiaEdlYWZmY2NVMW5jVnY5cHplUmR6UjdTM0wtYkdsN2JpN1IzZTZJQ0M0OU1hNXhxbFRDaWdFNGNGLUhJMi1kUFQyWlZsU0JmeS1obEdOZ0FrVEwtVENYLUVXel81MUlIM1BlX2FENVZBOEJZQjRLbjJESDJsZlpqRGszRy0tMVI1eXdFeXJ0T0xzVS10S2xrc2h2N2cwM2phajNTWkRYamJnUjFNY2kyU2NObTd4WmZuU29KRG9lNFIweHlIcHRqMFNVdmE?oc=5",
-     "date": "2026-12-18T16:00:00.000Z",
      "image": null,
      "readable": false,
      "trusted": true,
@@ -208,13 +208,13 @@
    "tldr": null,
    "move": {
     "name": "ETH",
-    "price": 1499,
-    "change24h": 0.9105269013157544,
-    "change7d": 3.444550554691813,
+    "price": 1498.09,
+    "change24h": 0.5367611641934096,
+    "change7d": 3.381752328537858,
     "reasons": [
      2,
      3,
-     6
+     9
     ]
    },
    "stories": [
@@ -222,15 +222,15 @@
      "rank": 1,
      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
      "fullTitle": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-     "summary": "Developers also agreed on a mechanism to enable quantum-resistant accounts without smart contracts.",
+     "summary": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
      "lang": "en",
      "points": [],
      "why": null,
      "source": "The Block",
      "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
      "date": "2026-12-18T16:53:00.000Z",
-     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1037473808-scaled.jpg",
-     "readable": true,
+     "image": null,
+     "readable": false,
      "trusted": true,
      "coverage": 1
     },
@@ -277,8 +277,8 @@
      "source": "The Block",
      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
      "date": "2026-12-18T05:40:00.000Z",
-     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-473006008-scaled.jpg",
-     "readable": true,
+     "image": null,
+     "readable": false,
      "trusted": true,
      "coverage": 1
     },
@@ -300,15 +300,15 @@
     },
     {
      "rank": 6,
-     "title": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
-     "fullTitle": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
-     "summary": null,
+     "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+     "fullTitle": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+     "summary": "S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
      "lang": "en",
      "points": [],
      "why": null,
-     "source": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGhzUllfR2UxLW5SWU81TzY2UUM0bHI4YWItUWNUX2dJdnNMelpEbzZlaEpBUTd5Z0FVUDc1QkRhNkdLajBieXFmcnktRXFCN3RjTThTbHZzRWlZZ2xGNXI5eDlQOUptLVZ5bDdtSHNHV3ZTTVlkUFBQb1ZyUkpiRE1ZdWtsT1hMMVZnX3JtYkxNX0ZYYXVkMnNkVm1MN3IzOHpndDg1Zl9TYU4xNURTVDNLWW8?oc=5",
-     "date": "2026-12-17T19:06:31.000Z",
+     "source": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+     "date": "2026-12-17T16:28:17.000Z",
      "image": null,
      "readable": false,
      "trusted": true,
@@ -316,22 +316,6 @@
     },
     {
      "rank": 7,
-     "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-     "fullTitle": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-     "summary": "S&P Global highlighted Ethereum's operational resilience while flagging Base's centralized dependencies and uptime risks.",
-     "lang": "en",
-     "points": [],
-     "why": null,
-     "source": "The Block",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-     "date": "2026-12-17T16:28:17.000Z",
-     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2182159386-scaled.jpg",
-     "readable": true,
-     "trusted": true,
-     "coverage": 1
-    },
-    {
-     "rank": 8,
      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
      "fullTitle": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
      "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days.",
@@ -347,23 +331,7 @@
      "coverage": 1
     },
     {
-     "rank": 9,
-     "title": "Validity ETH (VAL-ETH) Seasonal Returns Chart - Yahoo Finance",
-     "fullTitle": "Validity ETH (VAL-ETH) Seasonal Returns Chart - Yahoo Finance",
-     "summary": null,
-     "lang": "en",
-     "points": [],
-     "why": null,
-     "source": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92OFV1RHpoeGFCbU1Fekl6MUEwVEF4c0d2YmZqOWhHeURxLWZoQmc4RFFTLU9tcXhxVlltSjJ0VTNYRVM2aHMtbDZDRlJDSWtnbXkzenprOElPQ2VFUVdnY2l6dS1UQQ?oc=5",
-     "date": "2026-12-18T12:50:43.000Z",
-     "image": null,
-     "readable": false,
-     "trusted": true,
-     "coverage": 1
-    },
-    {
-     "rank": 10,
+     "rank": 8,
      "title": "S&P Rates Ethereum Safest Network for DeFi Lending, Base Ranks Last",
      "fullTitle": "S&P Rates Ethereum Safest Network for DeFi Lending, Base Ranks Last",
      "summary": null,
@@ -373,6 +341,38 @@
      "source": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUVEbjQwQk9jM08zRWVQMmFFUEU0WGVDbWVuS1JtQTI4RmhlMjk4eG1kb0ZJZk9YWEZNNEZsUnhFYlpJLUdOTHFJaEV2cGt2VFZBOXV5blh4d1NwVlZnZ3VVYVVfdENpZmdWQ1FCcE82RG42N20yLW4zNXYtTTJXUExURjc5dzRneUc3ZEl2MDBGYWlMaTN3RmNQZVQ?oc=5",
      "date": "2026-12-17T23:19:00.000Z",
+     "image": null,
+     "readable": false,
+     "trusted": true,
+     "coverage": 1
+    },
+    {
+     "rank": 9,
+     "title": "Current price of Ethereum for December 18, 2026",
+     "fullTitle": "Current price of Ethereum for December 18, 2026",
+     "summary": null,
+     "lang": "en",
+     "points": [],
+     "why": null,
+     "source": "Fortune",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vRkwzRWgzMmlBSFdVc211X09JZ1NBcHhVdk5WNXlhOXFVTmFnRjFwbDlwR05kVjBUN0VSQnpLMGRiUVlWRWVfMlFIZEtkaWc3R2p3c09TUzliZGJYcU5ma3FtR0xEWng0?oc=5",
+     "date": "2026-12-18T12:33:06.000Z",
+     "image": null,
+     "readable": false,
+     "trusted": true,
+     "coverage": 1
+    },
+    {
+     "rank": 10,
+     "title": "VanEck Ethereum ETF (ETHV) ETF Price and Holdings",
+     "fullTitle": "VanEck Ethereum ETF (ETHV) ETF Price and Holdings",
+     "summary": null,
+     "lang": "en",
+     "points": [],
+     "why": null,
+     "source": "Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYk9PdFZjQkdJaXdYeks3UUpMcEgyWVEtczZjUmpneGQwX3BQMXlKcUNRdkNkUDZVRXY0QnhBb3pIZk8yVkV3RFctR3BZY3I0ZEhJT0R2Q2ViZWVsU1RSSVdUT0hhejNHNUpBRThrN1RlRzFXd1NLYUJlcUFFTGtDZXdESQ?oc=5",
+     "date": "2026-12-18T17:19:36.000Z",
      "image": null,
      "readable": false,
      "trusted": true,
@@ -403,7 +403,7 @@
      "image": null,
      "readable": false,
      "trusted": true,
-     "coverage": 5
+     "coverage": 6
     },
     {
      "rank": 2,
@@ -423,13 +423,45 @@
     },
     {
      "rank": 3,
+     "title": "Strategist 'concerned' about stocks due to inflation, higher rates",
+     "fullTitle": "Strategist 'concerned' about stocks due to inflation, higher rates",
+     "summary": null,
+     "lang": "en",
+     "points": [],
+     "why": null,
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VMEp4U2VuUDE3dTRXYmx5VFk1aU9ZdVJabWR0Vjh1bFBCeV9zLU1KdUZ2eTFsSlhxOUFSSm9qY0lST3AwaEk5RTRhakdyeS1tSmh0dFRiMVh2TFFXd0kwa0xuVHpXYzA?oc=5",
+     "date": "2026-12-17T21:13:31.000Z",
+     "image": null,
+     "readable": false,
+     "trusted": true,
+     "coverage": 2
+    },
+    {
+     "rank": 4,
+     "title": "Micron Technology, Inc. (MU) Stock Price, News, Quote & History",
+     "fullTitle": "Micron Technology, Inc. (MU) Stock Price, News, Quote & History",
+     "summary": null,
+     "lang": "en",
+     "points": [],
+     "why": null,
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ucXRlT013TUFhTmhNV2ljVVFmanZhOXRUWDFQaXpWdGxxV2cyVzVXcDE3Q2o1a3Z1ZEl5dWk4RE93WUtnc3BMYkR2VQ?oc=5",
+     "date": "2026-12-18T15:41:39.000Z",
+     "image": null,
+     "readable": false,
+     "trusted": true,
+     "coverage": 3
+    },
+    {
+     "rank": 5,
      "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar",
      "fullTitle": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar",
      "summary": null,
      "lang": "en",
      "points": [],
      "why": null,
-     "source": "Bloomberg.com",
+     "source": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5",
      "date": "2026-12-17T21:34:29.000Z",
      "image": null,
@@ -438,7 +470,7 @@
      "coverage": 1
     },
     {
-     "rank": 4,
+     "rank": 6,
      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
      "fullTitle": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
      "summary": null,
@@ -454,23 +486,7 @@
      "coverage": 1
     },
     {
-     "rank": 5,
-     "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
-     "fullTitle": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
-     "summary": null,
-     "lang": "en",
-     "points": [],
-     "why": null,
-     "source": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
-     "date": "2026-12-18T16:39:35.000Z",
-     "image": null,
-     "readable": false,
-     "trusted": true,
-     "coverage": 1
-    },
-    {
-     "rank": 6,
+     "rank": 7,
      "title": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%",
      "fullTitle": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%",
      "summary": null,
@@ -486,7 +502,7 @@
      "coverage": 1
     },
     {
-     "rank": 7,
+     "rank": 8,
      "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
      "fullTitle": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
      "summary": null,
@@ -502,7 +518,7 @@
      "coverage": 1
     },
     {
-     "rank": 8,
+     "rank": 9,
      "title": "Asian Stocks Mixed as Investors Weigh Fed’s Next Move",
      "fullTitle": "Asian Stocks Mixed as Investors Weigh Fed’s Next Move",
      "summary": null,
@@ -512,22 +528,6 @@
      "source": "WSJ",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUExT3lRZ3hqRHZhbVZMeFVVN3BqdHdFMlhueDFjbFBGLWFXbGlPbWdmQjQ3clozS0NhS3BFTmRZYTd6NDRLcFBTU2k0SnJaOGNsRERfTHlBS054cWhadVBRbksyeDJSTVFqVTFERDVyTEpRX3g1bGpPS2JfSzBqRXBRUkJKSDlyenJzYUxuZVhNdENmTDhoSw?oc=5",
      "date": "2026-12-18T17:10:41.000Z",
-     "image": null,
-     "readable": false,
-     "trusted": true,
-     "coverage": 1
-    },
-    {
-     "rank": 9,
-     "title": "Anthropic's Nasdaq-100 Entry Could Trigger $18.7 Billion In Buying. But A Wave Of New Shares Is Coming.",
-     "fullTitle": "Anthropic's Nasdaq-100 Entry Could Trigger $18.7 Billion In Buying. But A Wave Of New Shares Is Coming.",
-     "summary": null,
-     "lang": "en",
-     "points": [],
-     "why": null,
-     "source": "Yahoo Finance Singapore",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc18yU2FHWHZEUURFcm8yNVlpMXpfRjZYVUM0LVZoSloyOGdPOTBORTUza3o5T1FxYmVZZWI4R2VQMGIyTjBzTTM3Zi1zeFcwbEY0UmZRMG01YjFWTUZvS2dncUQ3ZXMyS0o2WWp0QVN4Tm8zZGlGVkpmWDdXR3F5enduUHdGYlVja3c?oc=5",
-     "date": "2026-12-18T17:25:25.000Z",
      "image": null,
      "readable": false,
      "trusted": true,
