@@ -1,0 +1,50 @@
+name: AA news update
+
+on:
+  schedule:
+    # Twice a day (times are UTC):
+    # 05:17 UTC = 07:17 Riga time in winter (08:17 in summer)
+    # 15:47 UTC = 17:47 Riga time in winter (18:47 in summer), while US stock markets are open
+    - cron: "17 5 * * *"
+    - cron: "47 15 * * *"
+  workflow_dispatch: {}   # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency: aa-update
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch news and write the update
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
+        run: node scripts/build-brief.mjs
+      - name: Save the update
+        run: |
+          git config user.name "aa-news-bot"
+          git config user.email "aa-news-bot@users.noreply.github.com"
+          git add data
+          git commit -m "News for $(date -u '+%F %H:%M') UTC" || echo "No changes"
+          git push
+      - name: Send phone notification
+        if: ${{ vars.NTFY_TOPIC != '' }}
+        env:
+          NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
+          APP_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          curl -sS --fail \
+            -H "Title: AA - fresh news is in" \
+            -H "Click: $APP_URL" \
+            -H "Tags: tennis" \
+            --data-binary @data/notification.txt \
+            "https://ntfy.sh/$NTFY_TOPIC"
